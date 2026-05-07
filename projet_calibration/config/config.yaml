@@ -1,0 +1,20 @@
+data_dir: "data"
+results_dir: "results"
+logs_dir: "logs"
+extension: ".dx"
+
+standard_regions_file: "data/metadata/peak_regions_standard.csv"
+pure_shift_regions_file: "data/metadata/peak_regions_pure_shift.csv"
+excel_file: "data/2_Analytical Chemistry Data.xlsx"
+
+ref_guess: -3.0
+ref_window: 0.4
+ref_target: 0.0
+
+zero_int_min: -0.1
+zero_int_max: 0.1
+zero_x_min: 0.5
+zero_x_max: -0.5
+
+plot_margin: 0.10
+concentration_kind: "sample_preparation"

@@ -1,0 +1,38 @@
+# Snakemake
+**/.snakemake/
+**/.smk/
+*.smk.log
+.dag
+.rulegraph
+
+# Results
+results/
+results_old_before_pureshift_fix/
+logs/
+logs_old_before_pureshift_fix/
+backup_before_new_rerun/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Conda
+.conda/
+conda-lock.yml
